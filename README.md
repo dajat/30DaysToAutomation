@@ -123,6 +123,7 @@ Each project folder contains its own README with:
 - Framework architecture  
 - Example test cases  
 
-Daily logs or notes may be included under a `/docs` folder.
+- [Engineering challenges](docs/engineering-challenges.md) covers framework design decisions, trade-offs, and remaining work.
+- [Troubleshooting and root cause analysis](docs/troubleshooting-and-rca.md) records historical CI and test repairs.
 
 ---

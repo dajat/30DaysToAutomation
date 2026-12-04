@@ -1,0 +1,351 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e9]:
+        - generic [ref=e11]:
+          - img "ClassPilot Logo" [ref=e14]
+          - generic [ref=e15]:
+            - heading "ClassPilot" [level=2] [ref=e16]
+            - paragraph [ref=e17]: Education Management
+        - generic [ref=e18]:
+          - generic [ref=e19]: Teaching Tools
+          - list [ref=e21]:
+            - listitem [ref=e22]:
+              - link "Dashboard" [ref=e23]:
+                - /url: /
+                - img [ref=e24]
+                - generic [ref=e27]: Dashboard
+            - listitem [ref=e28]:
+              - link "Students" [ref=e29]:
+                - /url: /students
+                - img [ref=e30]
+                - generic [ref=e35]: Students
+            - listitem [ref=e36]:
+              - link "Attendance" [ref=e37]:
+                - /url: /attendance
+                - img [ref=e38]
+                - generic [ref=e41]: Attendance
+            - listitem [ref=e42]:
+              - link "Schedule" [ref=e43]:
+                - /url: /schedule
+                - img [ref=e44]
+                - generic [ref=e46]: Schedule
+            - listitem [ref=e47]:
+              - link "Grades" [ref=e48]:
+                - /url: /grades
+                - img [ref=e49]
+                - generic [ref=e52]: Grades
+            - listitem [ref=e53]:
+              - link "Assignments" [ref=e54]:
+                - /url: /assignments
+                - img [ref=e55]
+                - generic [ref=e58]: Assignments
+            - listitem [ref=e59]:
+              - link "Lesson Plans" [ref=e60]:
+                - /url: /lesson-plans
+                - img [ref=e61]
+                - generic [ref=e64]: Lesson Plans
+            - listitem [ref=e65]:
+              - link "Communications" [ref=e66]:
+                - /url: /communications
+                - img [ref=e67]
+                - generic [ref=e70]: Communications
+            - listitem [ref=e71]:
+              - link "Reports" [ref=e72]:
+                - /url: /reports
+                - img [ref=e73]
+                - generic [ref=e75]: Reports
+            - listitem [ref=e76]:
+              - link "Notes & Feedback" [ref=e77]:
+                - /url: /notes
+                - img [ref=e78]
+                - generic [ref=e80]: Notes & Feedback
+        - generic [ref=e81]:
+          - generic [ref=e82]: User Views
+          - list [ref=e84]:
+            - listitem [ref=e85]:
+              - link "Parent View" [ref=e86]:
+                - /url: /parent-view
+                - img [ref=e87]
+                - generic [ref=e90]: Parent View
+            - listitem [ref=e91]:
+              - link "Student View" [ref=e92]:
+                - /url: /student-view
+                - img [ref=e93]
+                - generic [ref=e95]: Student View
+      - generic [ref=e96]:
+        - banner [ref=e97]:
+          - generic [ref=e99]:
+            - button "Toggle Sidebar" [ref=e101] [cursor=pointer]:
+              - img
+              - generic [ref=e102]: Toggle Sidebar
+            - generic [ref=e103]:
+              - heading "Welcome back, hello" [level=2] [ref=e104]
+              - paragraph [ref=e105]: Tuesday, November 24, 2026
+            - generic [ref=e106]:
+              - button "7" [ref=e107] [cursor=pointer]:
+                - img
+                - generic [ref=e108]: "7"
+              - button "H" [ref=e109] [cursor=pointer]:
+                - generic [ref=e111]: H
+        - main [ref=e112]:
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - heading "Class Schedule" [level=1] [ref=e118]
+                - paragraph [ref=e119]: Manage your daily schedule and events
+              - generic [ref=e120]:
+                - button "Export" [ref=e121] [cursor=pointer]:
+                  - img
+                  - text: Export
+                - button "Share" [ref=e122] [cursor=pointer]:
+                  - img
+                  - text: Share
+                - button "Add Event" [ref=e123] [cursor=pointer]:
+                  - img
+                  - text: Add Event
+            - generic [ref=e124]:
+              - generic [ref=e127]:
+                - img [ref=e129]
+                - generic [ref=e131]:
+                  - paragraph [ref=e132]: This Week
+                  - paragraph [ref=e133]: "8"
+              - generic [ref=e136]:
+                - img [ref=e138]
+                - generic [ref=e140]:
+                  - paragraph [ref=e141]: Classes
+                  - paragraph [ref=e142]: "2"
+              - generic [ref=e145]:
+                - img [ref=e147]
+                - generic [ref=e152]:
+                  - paragraph [ref=e153]: Meetings
+                  - paragraph [ref=e154]: "2"
+              - generic [ref=e157]:
+                - img [ref=e159]
+                - generic [ref=e162]:
+                  - paragraph [ref=e163]: Today
+                  - paragraph [ref=e164]: "4"
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - img [ref=e169]
+                - textbox "Search events..." [ref=e172]
+              - combobox [ref=e173] [cursor=pointer]:
+                - img [ref=e174]
+                - generic: All Types
+                - img [ref=e176]
+              - generic [ref=e178]:
+                - switch "Show Completed" [checked] [ref=e179] [cursor=pointer]
+                - generic [ref=e180]: Show Completed
+              - generic [ref=e181]:
+                - button "Day" [ref=e182] [cursor=pointer]
+                - button "Week" [ref=e183] [cursor=pointer]
+                - button "Month" [ref=e184] [cursor=pointer]
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - heading "Calendar" [level=3] [ref=e188]
+                - generic [ref=e189]:
+                  - generic [ref=e193]:
+                    - generic [ref=e194]:
+                      - generic [ref=e195]: November 2026
+                      - generic:
+                        - button "Go to previous month" [ref=e196] [cursor=pointer]:
+                          - img
+                        - button "Go to next month" [ref=e197] [cursor=pointer]:
+                          - img
+                    - grid "November 2026" [ref=e198]:
+                      - rowgroup [ref=e199]:
+                        - row "Sunday Monday Tuesday Wednesday Thursday Friday Saturday" [ref=e200]:
+                          - columnheader "Sunday" [ref=e201]: Su
+                          - columnheader "Monday" [ref=e202]: Mo
+                          - columnheader "Tuesday" [ref=e203]: Tu
+                          - columnheader "Wednesday" [ref=e204]: We
+                          - columnheader "Thursday" [ref=e205]: Th
+                          - columnheader "Friday" [ref=e206]: Fr
+                          - columnheader "Saturday" [ref=e207]: Sa
+                      - rowgroup [ref=e208]:
+                        - row "1 2 3 4 5 6 7" [ref=e209]:
+                          - gridcell "1" [ref=e210] [cursor=pointer]
+                          - gridcell "2" [ref=e211] [cursor=pointer]
+                          - gridcell "3" [ref=e212] [cursor=pointer]
+                          - gridcell "4" [ref=e213] [cursor=pointer]
+                          - gridcell "5" [ref=e214] [cursor=pointer]
+                          - gridcell "6" [ref=e215] [cursor=pointer]
+                          - gridcell "7" [ref=e216] [cursor=pointer]
+                        - row "8 9 10 11 12 13 14" [ref=e217]:
+                          - gridcell "8" [ref=e218] [cursor=pointer]
+                          - gridcell "9" [ref=e219] [cursor=pointer]
+                          - gridcell "10" [ref=e220] [cursor=pointer]
+                          - gridcell "11" [ref=e221] [cursor=pointer]
+                          - gridcell "12" [ref=e222] [cursor=pointer]
+                          - gridcell "13" [ref=e223] [cursor=pointer]
+                          - gridcell "14" [ref=e224] [cursor=pointer]
+                        - row "15 16 17 18 19 20 21" [ref=e225]:
+                          - gridcell "15" [ref=e226] [cursor=pointer]
+                          - gridcell "16" [ref=e227] [cursor=pointer]
+                          - gridcell "17" [ref=e228] [cursor=pointer]
+                          - gridcell "18" [ref=e229] [cursor=pointer]
+                          - gridcell "19" [ref=e230] [cursor=pointer]
+                          - gridcell "20" [ref=e231] [cursor=pointer]
+                          - gridcell "21" [ref=e232] [cursor=pointer]
+                        - row "22 23 24 25 26 27 28" [ref=e233]:
+                          - gridcell "22" [ref=e234] [cursor=pointer]
+                          - gridcell "23" [ref=e235] [cursor=pointer]
+                          - gridcell "24" [selected] [ref=e236] [cursor=pointer]
+                          - gridcell "25" [ref=e237] [cursor=pointer]
+                          - gridcell "26" [ref=e238] [cursor=pointer]
+                          - gridcell "27" [ref=e239] [cursor=pointer]
+                          - gridcell "28" [ref=e240] [cursor=pointer]
+                        - row "29 30 1 2 3 4 5" [ref=e241]:
+                          - gridcell "29" [ref=e242] [cursor=pointer]
+                          - gridcell "30" [ref=e243] [cursor=pointer]
+                          - gridcell "1" [ref=e244] [cursor=pointer]
+                          - gridcell "2" [ref=e245] [cursor=pointer]
+                          - gridcell "3" [ref=e246] [cursor=pointer]
+                          - gridcell "4" [ref=e247] [cursor=pointer]
+                          - gridcell "5" [ref=e248] [cursor=pointer]
+                  - button "Go to Today" [ref=e250] [cursor=pointer]
+              - generic [ref=e251]:
+                - generic [ref=e253]:
+                  - heading "Week of Nov 23, 2026" [level=3] [ref=e254]:
+                    - img [ref=e255]
+                    - generic [ref=e257]: Week of Nov 23, 2026
+                  - generic [ref=e258]:
+                    - button [ref=e259] [cursor=pointer]:
+                      - img
+                    - button "Today" [ref=e260] [cursor=pointer]
+                    - button [ref=e261] [cursor=pointer]:
+                      - img
+                - generic [ref=e264]:
+                  - generic [ref=e265] [cursor=pointer]:
+                    - generic [ref=e266]:
+                      - paragraph [ref=e267]: Mon
+                      - paragraph [ref=e268]: "23"
+                    - generic [ref=e270]:
+                      - img [ref=e271]
+                      - paragraph [ref=e272]: Add event
+                  - generic [ref=e273] [cursor=pointer]:
+                    - generic [ref=e274]:
+                      - paragraph [ref=e275]: Tue
+                      - paragraph [ref=e276]: "24"
+                    - generic [ref=e277]:
+                      - generic [ref=e278]:
+                        - generic [ref=e279]:
+                          - img [ref=e280]
+                          - generic [ref=e283]: 09:00
+                        - paragraph [ref=e284]: Advanced Mathematics
+                        - generic [ref=e285]:
+                          - img [ref=e286]
+                          - generic [ref=e289]: Room B-204
+                      - generic [ref=e290]:
+                        - generic [ref=e291]:
+                          - img [ref=e292]
+                          - generic [ref=e295]: 11:00
+                        - paragraph [ref=e296]: Geometry Class
+                        - generic [ref=e297]:
+                          - img [ref=e298]
+                          - generic [ref=e301]: Room B-204
+                      - generic [ref=e302]:
+                        - generic [ref=e303]:
+                          - img [ref=e304]
+                          - generic [ref=e307]: 12:30
+                        - paragraph [ref=e308]: Lunch Break
+                      - generic [ref=e309]:
+                        - generic [ref=e310]:
+                          - img [ref=e311]
+                          - generic [ref=e314]: 14:00
+                        - paragraph [ref=e315]: Parent-Teacher Conferences
+                        - generic [ref=e316]:
+                          - img [ref=e317]
+                          - generic [ref=e320]: Conference Room
+                  - generic [ref=e321] [cursor=pointer]:
+                    - generic [ref=e322]:
+                      - paragraph [ref=e323]: Wed
+                      - paragraph [ref=e324]: "25"
+                    - generic [ref=e325]:
+                      - generic [ref=e326]:
+                        - generic [ref=e327]:
+                          - img [ref=e328]
+                          - generic [ref=e331]: 08:00
+                        - paragraph [ref=e332]: Department Meeting
+                        - generic [ref=e333]:
+                          - img [ref=e334]
+                          - generic [ref=e337]: Staff Room
+                      - generic [ref=e338]:
+                        - generic [ref=e339]:
+                          - img [ref=e340]
+                          - generic [ref=e343]: 15:00
+                        - paragraph [ref=e344]: Office Hours
+                        - generic [ref=e345]:
+                          - img [ref=e346]
+                          - generic [ref=e349]: Room B-204
+                  - generic [ref=e350] [cursor=pointer]:
+                    - generic [ref=e351]:
+                      - paragraph [ref=e352]: Thu
+                      - paragraph [ref=e353]: "26"
+                    - generic [ref=e355]:
+                      - generic [ref=e356]:
+                        - img [ref=e357]
+                        - generic [ref=e360]: 17:00
+                      - paragraph [ref=e361]: Grade Submission Deadline
+                  - generic [ref=e362] [cursor=pointer]:
+                    - generic [ref=e363]:
+                      - paragraph [ref=e364]: Fri
+                      - paragraph [ref=e365]: "27"
+                    - generic [ref=e367]:
+                      - generic [ref=e368]:
+                        - img [ref=e369]
+                        - generic [ref=e372]: 09:00
+                      - paragraph [ref=e373]: Midterm Exam
+                      - generic [ref=e374]:
+                        - img [ref=e375]
+                        - generic [ref=e378]: Exam Hall A
+                  - generic [ref=e379] [cursor=pointer]:
+                    - generic [ref=e380]:
+                      - paragraph [ref=e381]: Sat
+                      - paragraph [ref=e382]: "28"
+                    - generic [ref=e384]:
+                      - img [ref=e385]
+                      - paragraph [ref=e386]: Add event
+                  - generic [ref=e387] [cursor=pointer]:
+                    - generic [ref=e388]:
+                      - paragraph [ref=e389]: Sun
+                      - paragraph [ref=e390]: "29"
+                    - generic [ref=e392]:
+                      - img [ref=e393]
+                      - paragraph [ref=e394]: Add event
+            - generic [ref=e395]:
+              - heading "Quick Actions" [level=3] [ref=e397]
+              - generic [ref=e399]:
+                - button "Add Class" [ref=e400] [cursor=pointer]:
+                  - img
+                  - generic [ref=e401]: Add Class
+                - button "Add Meeting" [ref=e402] [cursor=pointer]:
+                  - img
+                  - generic [ref=e403]: Add Meeting
+                - button "Add Exam" [ref=e404] [cursor=pointer]:
+                  - img
+                  - generic [ref=e405]: Add Exam
+                - button "Office Hours" [ref=e406] [cursor=pointer]:
+                  - img
+                  - generic [ref=e407]: Office Hours
+    - region "Notifications (F8)":
+      - list [ref=e409]:
+        - status [ref=e410]:
+          - generic [ref=e411]:
+            - generic [ref=e412]: Welcome back!
+            - generic [ref=e413]: You have been signed in successfully.
+          - button [ref=e414] [cursor=pointer]:
+            - img [ref=e415]
+    - region "Notifications alt+T"
+  - complementary "Edit with Lovable" [ref=e419]:
+    - link "Edit with Lovable" [ref=e420]:
+      - /url: https://lovable.dev/projects/lovp_5g1fg118xh8yjtp2g9j49zasts?utm_source=lovable-badge
+      - generic [ref=e421]: Edit with
+      - img [ref=e423]
+    - button "Dismiss" [ref=e428] [cursor=pointer]:
+      - img [ref=e429]
+  - status [ref=e431]: Notification Welcome back!You have been signed in successfully.
+```
