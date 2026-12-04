@@ -26,5 +26,4 @@ npx playwright show-report
 ## 📚 Documentation
 
 - [Engineering challenges](docs/engineering-challenges.md) explains test design, CI reproducibility, and debugging trade-offs.
-- [Technical challenges and root cause analysis](docs/troubleshooting-and-rca.md) records fixes and links to historical CI evidence. [Download the Word document](docs/technical-troubleshooting-rca.docx?raw=true).
 - [Weekly exercises](playwright.learning.config.js) cover locator practice and failure artifacts. [Week 4](Week-Four-Learning/README.md) walks through the browser smoke workflow.
