@@ -1,29 +1,31 @@
 # 30 Days to Automation
 
-A Playwright and JavaScript test automation portfolio built during a 30-day challenge. It covers cross-browser UI testing, API checks, and test reporting in GitHub Actions.
+**Playwright · JavaScript · GitHub Actions · API Testing · Cross-Browser CI**
 
-## What to review
+## Business problem
 
-| Area | Coverage | GitHub Actions |
-| --- | --- | --- |
-| [Browser suite](playwright.config.js) | Student and schedule workflows in Chromium, Firefox, and WebKit | [Playwright runs](https://github.com/dajat/30DaysToAutomation/actions/workflows/playwright.yml) |
-| [API and smoke tests](CI-CD/playwright.config.js) | JSONPlaceholder response checks, shop smoke tests, and a manual bank login check with GitHub Actions secrets | [CI/CD runs](https://github.com/dajat/30DaysToAutomation/actions/workflows/ci-cd-playwright.yml) |
-| [Mini-Shop checkout](Mini-Shop-Project/tests/checkout.spec.js) | Cart preservation through sign-in and navigation to checkout | [Mini-Shop runs](https://github.com/dajat/30DaysToAutomation/actions/workflows/mini-shop-playwright.yml) |
+Manual regression tests slow feedback; inconsistent CI makes failures harder to diagnose. This guided portfolio explores repeatable automated checks for release confidence.
 
-The [student tests](tests/student.spec.js) use unique test data and clean up after each test. The workflows are configured to upload HTML reports, and the CI/CD workflow also collects available failure traces and videos.
+## Approach and solution
 
-## Try the API suite
+Building on QA practices, Playwright tests student, scheduling, API, and Mini-Shop workflows. GitHub Actions executes suites; reports, screenshots, traces, and videos support troubleshooting.
 
-From a checkout, use Node.js 24 to run the standalone API suite against the public JSONPlaceholder service.
+| Engineering area | Evidence |
+| --- | --- |
+| Cross-browser UI testing | [Browser tests and CI workflow](.github/workflows/playwright.yml) |
+| API and smoke tests | [CI/CD Playwright workflow](.github/workflows/ci-cd-playwright.yml) |
+| Checkout validation | [Mini-Shop workflow](.github/workflows/mini-shop-playwright.yml) |
 
-```sh
-cd CI-CD
-npm ci
-npm test -- --project=api
-npx playwright show-report
-```
+## Results and business value
 
-## 📚 Documentation
+The [troubleshooting retrospective](docs/troubleshooting-and-rca.md) documents fixes to dependency reproducibility, selectors, test isolation, and CI environments. Three PR workflow runs were reported successful; this does not prove every test passed.
 
-- [Engineering challenges](docs/engineering-challenges.md) explains test design, CI reproducibility, and debugging trade-offs.
-- [Weekly exercises](playwright.learning.config.js) cover locator practice and failure artifacts. [Week 4](Week-Four-Learning/README.md) walks through the browser smoke workflow.
+The work demonstrates systematic debugging and automated feedback, not measured production savings.
+
+## Technical documentation
+
+- [Project guide: suites, workflows, and API commands](docs/project-guide.md)
+- [Engineering challenges](docs/engineering-challenges.md)
+- [Root cause analysis](docs/troubleshooting-and-rca.md)
+
+**Next step:** Align documented Node.js runtimes and extend automated validation into an AWS deployment pipeline.
