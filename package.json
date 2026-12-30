@@ -4,7 +4,6 @@
   "description": "A QA automation and CI portfolio demonstrating Playwright, JavaScript, API testing, cross-browser validation, and GitHub Actions.",
   "private": true,
   "type": "module",
-  "author": "Testamplify Instructor",
   "license": "ISC",
   "repository": {
     "type": "git",
@@ -15,7 +14,7 @@
     "url": "https://github.com/dajat/30DaysToAutomation/issues"
   },
   "engines": {
-    "node": "26.x"
+    "node": "24.x"
   },
   "scripts": {
     "test": "playwright test",
@@ -29,19 +28,7 @@
     "allure:open": "allure open ./allure-report",
     "allure:serve": "allure serve ./allure-results"
   },
-  "keywords": [
-    "playwright",
-    "javascript",
-    "qa-automation",
-    "software-testing",
-    "end-to-end-testing",
-    "api-testing",
-    "cross-browser-testing",
-    "page-object-model",
-    "ci-cd",
-    "github-actions",
-    "allure"
-  ],
+  "keywords": ["playwright", "javascript", "qa-automation", "software-testing", "end-to-end-testing", "api-testing", "cross-browser-testing", "page-object-model", "ci-cd", "github-actions", "allure"],
   "devDependencies": {
     "@playwright/test": "^1.58.2",
     "@types/node": "^20.19.35",
