@@ -12,3 +12,6 @@ allure-results/
 allure-report/
 
 .DS_Store
+
+# macOS metadata
+.DS_Store
